@@ -1,0 +1,57 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eduarda Aires — Engenharia de Software, Desenvolvimento e Dados">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6EFFB"/>
+      <stop offset="0.5" stop-color="#EEF2FC"/>
+      <stop offset="1" stop-color="#EAF6F2"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.5" fill="#9A88BE" opacity="0.16"/>
+    </pattern>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <!-- base -->
+  <rect x="0" y="0" width="1200" height="300" rx="30" fill="url(#bg)"/>
+
+  <!-- soft blobs -->
+  <circle cx="1040" cy="60" r="110" fill="#D6C2EC" opacity="0.45" filter="url(#blur)"/>
+  <circle cx="1150" cy="250" r="90" fill="#AECBF0" opacity="0.40" filter="url(#blur)"/>
+  <circle cx="90" cy="270" r="95" fill="#F6C9DE" opacity="0.38" filter="url(#blur)"/>
+
+  <!-- dot grid -->
+  <rect x="0" y="0" width="1200" height="300" rx="30" fill="url(#dots)"/>
+
+  <!-- thin frame -->
+  <rect x="6" y="6" width="1188" height="288" rx="26" fill="none" stroke="#D9CBEC" stroke-width="1.5"/>
+
+  <!-- sparkles -->
+  <g fill="#C6A9E6">
+    <path d="M872 66 C874 76 876 78 886 80 C876 82 874 84 872 94 C870 84 868 82 858 80 C868 78 870 76 872 66 Z"/>
+    <path d="M812 210 C813.5 217 815 218.5 822 220 C815 221.5 813.5 223 812 230 C810.5 223 809 221.5 802 220 C809 218.5 810.5 217 812 210 Z" opacity="0.8"/>
+    <path d="M1092 150 C1093.5 157 1095 158.5 1102 160 C1095 161.5 1093.5 163 1092 170 C1090.5 163 1089 161.5 1082 160 C1089 158.5 1090.5 157 1092 150 Z" opacity="0.7"/>
+  </g>
+
+  <!-- delicate code motif -->
+  <text x="905" y="205" font-family="'Fira Code', 'DejaVu Sans Mono', monospace" font-size="140" font-weight="600" fill="#C9B6E4" opacity="0.55">&lt;/&gt;</text>
+
+  <!-- name + subtitle -->
+  <text x="78" y="128" font-family="'Trebuchet MS', Verdana, sans-serif" font-size="60" font-weight="700" fill="#584F6E" letter-spacing="0.5">Eduarda Aires</text>
+  <text x="80" y="170" font-family="'Trebuchet MS', Verdana, sans-serif" font-size="23" font-weight="500" fill="#8B7FA8">Engenharia de Software  ·  Desenvolvimento &amp; Dados</text>
+
+  <!-- pills -->
+  <g font-family="'Trebuchet MS', Verdana, sans-serif" font-size="17" font-weight="600" fill="#6C6090">
+    <rect x="80" y="200" width="168" height="38" rx="19" fill="url(#pill)" stroke="#DDD0EF"/>
+    <text x="164" y="224" text-anchor="middle">React · Next.js</text>
+    <rect x="260" y="200" width="150" height="38" rx="19" fill="url(#pill)" stroke="#CFE1F5"/>
+    <text x="335" y="224" text-anchor="middle">Python · SQL</text>
+    <rect x="422" y="200" width="132" height="38" rx="19" fill="url(#pill)" stroke="#F6D3E4"/>
+    <text x="488" y="224" text-anchor="middle">Power BI</text>
+  </g>
+</svg>
